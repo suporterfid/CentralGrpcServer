@@ -1,5 +1,6 @@
-﻿using Grpc.Core;
+using Grpc.Core;
 using Microsoft.Extensions.Logging;
+using System;
 using System.Collections.Concurrent;
 using System.Threading.Tasks;
 
@@ -13,6 +14,27 @@ namespace GrpcEventService
         public CentralGrpcServer(ILogger<CentralGrpcServer> logger)
         {
             _logger = logger;
+        }
+
+        public override Task<PublishReply> Publish(EventRequest request, ServerCallContext context)
+        {
+            if (request is null)
+            {
+                throw new ArgumentNullException(nameof(request));
+            }
+
+            var eventType = string.IsNullOrWhiteSpace(request.EventType) ? "unknown" : request.EventType;
+            var payload = request.PayloadJson ?? string.Empty;
+
+            _logger.LogInformation("Received event {EventType} with payload: {Payload}", eventType, payload);
+
+            var reply = new PublishReply
+            {
+                Status = "Success",
+                Message = $"Event {eventType} received successfully."
+            };
+
+            return Task.FromResult(reply);
         }
 
         public override async Task CommandStream(IAsyncStreamReader<CommandMessage> requestStream, IServerStreamWriter<CommandMessage> responseStream, ServerCallContext context)
@@ -76,4 +98,3 @@ namespace GrpcEventService
         }
     }
 }
-
