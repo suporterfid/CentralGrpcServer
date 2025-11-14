@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+option csharp_namespace = "GrpcEventService";
+
+service GrpcEventService {
+  rpc CommandStream (stream CommandMessage) returns (stream CommandMessage);
+  rpc Publish (EventRequest) returns (PublishReply);
+}
+
+message CommandMessage {
+  string deviceId = 1;
+  string commandType = 2;
+  string payloadJson = 3;
+  string response = 4;
+}
+
+message EventRequest {
+  string eventType = 1;
+  string payloadJson = 2;
+}
+
+message PublishReply {
+  string status = 1;
+  string message = 2;
+}

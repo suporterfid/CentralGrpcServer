@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alexa\\Dropbox\\workspace\\impinj\\grpc-server\\CentralGrpcServer\\CentralGrpcServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76CEDA92-A866-4081-831E-3961298BAAEB}|GrpcEventService.csproj|c:\\users\\alexa\\dropbox\\workspace\\impinj\\grpc-server\\centralgrpcserver\\centralgrpcserver\\grpceventservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{76CEDA92-A866-4081-831E-3961298BAAEB}|GrpcEventService.csproj|solutionrelative:grpceventservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76CEDA92-A866-4081-831E-3961298BAAEB}|GrpcEventService.csproj|c:\\users\\alexa\\dropbox\\workspace\\impinj\\grpc-server\\centralgrpcserver\\centralgrpcserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76CEDA92-A866-4081-831E-3961298BAAEB}|GrpcEventService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76CEDA92-A866-4081-831E-3961298BAAEB}|GrpcEventService.csproj|c:\\users\\alexa\\dropbox\\workspace\\impinj\\grpc-server\\centralgrpcserver\\centralgrpcserver\\centralgrpcserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76CEDA92-A866-4081-831E-3961298BAAEB}|GrpcEventService.csproj|solutionrelative:centralgrpcserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GrpcEventService",
+              "DocumentMoniker": "C:\\Users\\alexa\\Dropbox\\workspace\\impinj\\grpc-server\\CentralGrpcServer\\CentralGrpcServer\\GrpcEventService.csproj",
+              "RelativeDocumentMoniker": "GrpcEventService.csproj",
+              "ToolTip": "C:\\Users\\alexa\\Dropbox\\workspace\\impinj\\grpc-server\\CentralGrpcServer\\CentralGrpcServer\\GrpcEventService.csproj",
+              "RelativeToolTip": "GrpcEventService.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-30T15:47:32.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Dropbox\\workspace\\impinj\\grpc-server\\CentralGrpcServer\\CentralGrpcServer\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\alexa\\Dropbox\\workspace\\impinj\\grpc-server\\CentralGrpcServer\\CentralGrpcServer\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T15:46:38.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CentralGrpcServer.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Dropbox\\workspace\\impinj\\grpc-server\\CentralGrpcServer\\CentralGrpcServer\\CentralGrpcServer.cs",
+              "RelativeDocumentMoniker": "CentralGrpcServer.cs",
+              "ToolTip": "C:\\Users\\alexa\\Dropbox\\workspace\\impinj\\grpc-server\\CentralGrpcServer\\CentralGrpcServer\\CentralGrpcServer.cs",
+              "RelativeToolTip": "CentralGrpcServer.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T15:42:21.431Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1498,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
